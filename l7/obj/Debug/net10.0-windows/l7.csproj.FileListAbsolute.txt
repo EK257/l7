@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\l7\l7\bin\Debug\net10.0-windows\l7.exe
+C:\Users\USER\source\repos\l7\l7\bin\Debug\net10.0-windows\l7.deps.json
+C:\Users\USER\source\repos\l7\l7\bin\Debug\net10.0-windows\l7.runtimeconfig.json
+C:\Users\USER\source\repos\l7\l7\bin\Debug\net10.0-windows\l7.dll
+C:\Users\USER\source\repos\l7\l7\bin\Debug\net10.0-windows\l7.pdb
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.Form1.resources
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.AssemblyInfo.cs
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.dll
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\refint\l7.dll
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.pdb
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\l7.genruntimeconfig.cache
+C:\Users\USER\source\repos\l7\l7\obj\Debug\net10.0-windows\ref\l7.dll
